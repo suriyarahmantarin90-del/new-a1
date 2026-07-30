@@ -1,12 +1,207 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./style.css">
+    <title>My First Website </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
-   <h2>hello,bd</h2>
+    <nav class="nav">
+        <div class="icon">
+            <img src="assets/logo.png" alt="">
+        </div>
+
+
+        <div class="items">
+            <ul class="reg-items">
+                <li>Speakers</li>
+                <li>Schedule</li>
+                <li>Tracks</li>
+                <li>Venue</li>
+                <li>Blog</li>
+
+            </ul>
+        </div>
+        <div>
+            <a class="btn" href="">Register Now</a>
+        </div>
+
+    </nav>
+
+    <section class="banner">
+        <div class="banner-text">
+            <h2>Code. Connect. Create</h2>
+            <p>Join 4,000+ engineers, founders, and builders at the premier developer <br>conference 26. Three days of
+                cutting-edge talks, hands-on workshops,and meaningful connections.</p>
+        </div>
+        <div class="banner-btn">
+            <a class="btn" href="">Register Now</a>
+        </div>
+    </section>
+
+    <section class="team">
+        <h2>Meet The Speakers</h2>
+        <div class="card-container">
+            <div class="card-section">
+                <div class="card">
+                    <img src="assets/andrej.png" alt="">
+                </div>
+                <div class="card-text">
+                    <p class="title">AI/ML</p>
+                    <H4>Andrej Karpathy</H4>
+                    <p class="description">Pretraining team, Antropic</p>
+                </div>
+            </div>
+            <div class="card-section">
+                <div class="card">
+                    <img src="assets/demis.png" alt="">
+                </div>
+                <div class="card-text">
+                    <p class="title">CLOUD & DEVOPS</p>
+                    <H4>Demis Hassabis</H4>
+                    <p class="description">Cofounder & CEO, Google Deepmind</p>
+                </div>
+            </div>
+        </div>
+        <div class="card-container">
+            <div class="card-section">
+                <div class="card">
+                    <img src="assets/gary.png" alt="">
+                </div>
+                <div class="card-text">
+                    <p class="title">FRONTEND</p>
+                    <H4>Gary Murcus</H4>
+                    <p class="description">Staff Engineer, Vercel</p>
+                </div>
+            </div>
+            <div class="card-section">
+                <div class="card">
+                    <img src="assets/mustafa.png" alt="">
+                </div>
+                <div class="card-text">
+                    <p class="title">SECUIRITY</p>
+                    <H4>Mustafa Suleyman</H4>
+                    <p class="description">CEO of Microsoft AI</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pricing-card-section">
+<div class="pricing-text">
+<h2>Secure Your Spot</h2>
+        <p>Early-bird pricing ends August 15, 2026.</p>
+</div>
+        
+        <div class="pricing-card-containers">
+            <div class="pricing-card">
+                
+                    <H4>STANDARD</H4>
+                    <H1>$399</H1>
+                    <H4>Per Person</H4>
+
+                    <hr class="pricing-card-hr">
+
+                    <ul class="pricing-card-li">
+                        <li>Access to all 3 conference days</li>
+                        <li>48 curated technical talks</li>
+                        <li>2 workshop sessions</li>
+                        <li>Networking lunch & cofee breaks</li>
+                        <li>Conference Swag bag</li>
+                        <li>Digital Recordings(30days)</li>
+                    </ul>
+            
+                <div class="pricing-sp-btn">
+                    <a class="pricing-btn" href="">Get Standard</a>
+                </div>
+            </div>
+            <div class="pricing-card pro">
+                <div>
+                    <H3>PRO</H3>
+                    <H1>$749</H1>
+                    <H4>Per Person</H4>
+                </div>
+                <hr class="pricing-card-hr pro-hr">
+                <div>
+                    <ul class="pricing-card-li">
+                        <li>Everything in Standard</li>
+                        <li>Unlimited workshop access</li>
+                        <li>Speakers meet & greet</li>
+                        <li>VIP networking dinner</li>
+                        <li>Lifetime recordings access</li>
+                        <li>1-on-1 mentorship (30 min)</li>
+                    </ul>
+                </div>
+                <div class="pricing-sp-btn ">
+                    <a class="pricing-btn pro-btn" href="">Get Pro</a>
+                </div>
+            </div>
+            <div class="pricing-card team-card">
+
+                <H4>TEAM</H4>
+                <H1>$5,999</H1>
+                <H4>up to 10 people</H4>
+
+                <hr class="pricing-card-hr">
+
+                <ul class="pricing-card-li">
+                    <li>Everything in Pro(10 seats)</li>
+                    <li>Dedicated team lounge access</li>
+                    <li>Private workshop booking</li>
+                    <li>Company logo on event page</li>
+                    <li>Recruitment booth(1day)</li>
+                    <li>Priority customer support</li>
+                </ul>
+
+                <div class="pricing-sp-btn">
+                    <a class="pricing-btn team-btn" href="">Contact Us</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="extension">
+
+<h2>Contact Us</h2>
+<div class="form-container">
+<form action="/action_page.php">
+  <label for="fname">First Name</label>
+  <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+  <label for="lname">Last Name</label>
+  <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+  <label for="country">Country</label>
+  <select id="country" name="country">
+    <option value="australia">Australia</option>
+    <option value="canada">Canada</option>
+    <option value="usa">USA</option>
+    <option value="bangladesh">bangladesh</option>
+    <!-- ////////    _______________________________________________________________ -->
+    <option value="Ireland">Ireland</option>
+    <option value="Norway">Norway</option>
+    <option value="Thailand">Thailand</option>
+    <option value="Maxico">Maxico</option>
+    <option value="Brazil">Brazil</option>
+  </select>
+  
+  <input class="submit-btn" type="submit" value="Submit">
+</form>
+</div>
+    </section>
+
+    <section class="footer">
+
+    </section>
 </body>
+
 </html>

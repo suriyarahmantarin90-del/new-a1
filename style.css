@@ -1,0 +1,310 @@
+/* Navbar section starts___________________________________________________________ */
+
+*{
+    margin: 2px;
+    padding: 2px;
+}
+
+.nav{
+    
+     display: flex;
+     flex-direction: row;
+  justify-content: space-between;
+  background-color: white;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  /* padding: 0;
+  margin: 0; */
+  margin-right: 115.5px;
+  margin-left: 115.5px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+.reg-items{
+    display: flex;
+      justify-content: space-between;
+
+}
+.reg-items li{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+  /* padding: 20px; */
+  color: darkgrey;
+  font-weight: bold;
+  font-size: 26px;
+  margin-left: 24px;
+  margin-right: 24px;
+
+
+
+}
+.btn{
+text-decoration: none;
+color: white;
+font-weight: bold;
+background: #1d4ed8FF;
+padding-top: 12px;
+padding-bottom: 12px;
+padding-left: 41.5px;
+padding-right: 41.5px;
+border-radius: 12px;
+font-size: 24px;
+
+}
+
+/* Navbar section ends___________________________________________________________ */
+
+/* Banner Section Starts _________________________________________________________*/
+.banner{
+  background-image: url("assets/banner.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+text-align: center;
+justify-content: space-between;
+}
+
+.banner-text{
+  color: white;
+  text-align: center;
+  margin-top: 100px;
+}
+.banner-text h2{
+  font-size: 80px;
+  font-weight: bold;
+}
+.banner-text p{
+  font-size: 22px;
+  font-weight: 400;
+}
+.banner-btn{
+  margin-top: 500px;
+  font-size: 24px;
+}
+
+/* Banner Section Ends_______________________________________________________________ */
+
+/* Speaker Section Starts____________________________________________________________ */
+.team{
+  align-items: center;
+}
+.team h2{
+  font-size: 60px;
+  text-align: center;
+  margin-top: 80px;
+  margin-bottom: 56px;
+}
+
+.card-section{
+  margin: 60px;
+  /* width: 640px;  */
+  border:1px solid rgb(230, 229, 229);
+  border-radius: 10px;
+  padding: 0;
+}
+.card{
+   /* height: 460px; */
+   margin: 0;
+   padding: 0;
+  
+}
+.card img{
+/* width: 642px; */
+/* height: 324px; */
+margin: 0;
+padding: 0;
+}
+.card-text h4{
+  font-size: 28px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.title{
+  font-size: 21px;
+  color: #1d4ed8FF;
+}
+
+.description{
+  font-size: 18px;
+  color: gray;
+}
+.card-text{
+  padding-right: 20px;
+  padding-left: 20px;
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+.card-container{
+  display: flex;
+ justify-content: center;
+  align-items: center;
+} 
+
+/* Speaker Section ENds______________________________________________________________ */
+
+/* Pricing Card Section starts_______________________________________________________ */
+
+
+.pricing-card{
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  padding: 32px;
+  margin: 24px;
+}
+li::marker {
+  color: #60a5fa;
+}
+
+.pricing-card-hr{
+border: 0; 
+ border-top: 1px solid lightgray;
+ margin-top: 20px;
+ margin-bottom: 20px;
+}
+.pro-hr{
+  border-top: 1px solid rgb(58, 57, 57);
+}
+.pricing-card h4, h3{
+  color: gray;
+}
+.pricing-card h1{
+  font-weight: bolder;
+}
+.pricing-btn{
+  text-decoration: none;
+font-weight: bold;
+color:#2563ebFF;
+padding-top: 9px;
+padding-bottom: 9px;
+padding-left: 125px;
+padding-right: 125px;
+border-radius: 12px;
+font-size: 24px;
+border: 1px solid #2563ebFF;
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.pricing-sp-btn{
+margin-top: 34px;
+margin-right: 34px;
+margin-left: 0;
+margin-bottom: 50px;
+
+}
+.pricing-text{
+text-align: center;
+margin-bottom: 40px;
+margin-top: 100px;
+}
+.pricing-text h2{
+  margin-bottom: 10px;
+}
+.pricing-card-containers{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+
+}
+.pricing-card-li{
+  margin-left: 15px;
+  font-size: 21px;
+}
+.pricing-card-section h2{
+  font-size: 60px;
+    align-items: center;
+}
+.pricing-card h1{
+  font-size: 52px;
+}
+.pricing-card h4, h3{
+  font-size: 20px;
+}
+.pricing-card-section p{
+  font-size: 24px;
+    align-items: center;
+
+}
+.pricing-card-sectioin{
+  align-items: center;
+}
+.pro{
+  background-color: #0d1b2aFF;
+  color: white;
+}
+.pro h3{  
+  color:  #93c5fd;
+}
+.pro-btn{
+  background-color: #2563eb;
+  color: white;
+}
+.team-card{
+  background-color: rgb(245, 244, 244);
+}
+.team-btn{
+  color: black;
+  border: 1px solid black;
+}
+/* Pricing Card Section ends_______________________________________________________ */
+
+/* Extension Section Starts______________________________________________________ */
+.extension h2{
+  font-size: 56px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 150px;
+  margin-bottom: 80px;
+  color: #0d1b2a;
+}
+.submit-btn{
+  font-size: 30px;
+}
+form {
+  width: 80%;
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+  
+}
+.form-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+label {display: block;}
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=submit] {
+  width: 100%;
+  background-color: #0d1b2a;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=submit]:hover {
+  background-color: #0d1b2a;
+}
+
+
+/* Extension Section Ends____________________________________________________________ */
